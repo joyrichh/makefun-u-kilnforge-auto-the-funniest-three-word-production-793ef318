@@ -14,7 +14,7 @@ the keyboard (the oldest outage meme there is)."""
 import os
 from pathlib import Path
 
-GATE_MAX_CHARS = 140
+GATE_MAX_CHARS = 140  # sealed gate: entry.txt is 1-140 UTF-8 chars
 ALERT = 'Grandma Pushed Deploy (she only wanted the family photos backed up)'
 
 
